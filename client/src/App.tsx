@@ -1,57 +1,21 @@
 import { Logo } from "./Logo";
 import { ServiceCard } from "./ServiceCard";
 
-const categories = [
+const services = [
 
   {
 
-    title: "Media",
-
-    services: [
-
-      {
-
-        title: "OVERTURE",
-        description: "A fast, efficient and modern music app.",
-        href: "https://overture.windward.sh",
-
-      },
-
-      {
-
-        title: "Streamly",
-        description: "Stream movies, shows, and live TV.",
-        href: "https://streamly.windward.sh",
-
-      },
-
-    ],
+    title: "OVERTURE",
+    description: "A fast, efficient and modern music app.",
+    href: "https://overture.windward.sh",
 
   },
 
   {
 
-    title: "Agents",
-
-    services: [
-
-      {
-
-        title: "Prometheus",
-        description: "A multi-user, always-on agent server.",
-        href: "https://prometheus.windward.sh",
-
-      },
-
-      {
-
-        title: "Pandora",
-        description: "A native desktop coding agent.",
-        href: "https://pandora.windward.sh",
-
-      },
-
-    ],
+    title: "Streamly",
+    description: "Stream movies, shows, and live TV.",
+    href: "https://streamly.windward.sh",
 
   },
 
@@ -73,19 +37,9 @@ export function App() {
 
         <nav className="mt-16 grid w-full gap-8 sm:grid-cols-2">
 
-          {categories.map((category) => (
+          {services.map((service) => (
 
-            <section key={category.title} className="flex flex-col gap-3">
-
-              <h2 className="px-1 pb-2 text-center text-[21px] font-body text-[#fafafa]">{category.title}</h2>
-
-              {category.services.map((service) => (
-
-                <ServiceCard key={service.title} {...service} />
-
-              ))}
-
-            </section>
+            <ServiceCard key={service.title} {...service} />
 
           ))}
 
